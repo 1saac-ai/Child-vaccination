@@ -148,6 +148,7 @@ def filter_options(label, items):
     ]
 
 app = Dash(__name__)
+server = app.server
 
 app.layout = html.Main(
     [
